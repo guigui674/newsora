@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEWSORA — L'information en direct</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+  color: #172033;
+}
+
+header {
+  background: #101a2d;
+  color: white;
+  padding: 22px 7%;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.logo span { color: #ff4545; }
+
+header p {
+  color: #cbd5e1;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+nav {
+  background: #1b2940;
+  padding: 15px 7%;
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover { color: #ff5555; }
+
+.container {
+  max-width: 1150px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.hero {
+  background: #172b49;
+  color: white;
+  border-radius: 12px;
+  padding: 35px;
+  margin-bottom: 40px;
+}
+
+.tag {
+  display: inline-block;
+  background: #e83c48;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #d3ddeb;
+  line-height: 1.6;
+}
+
+.articles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 23px;
+  box-shadow: 0 3px 14px #0000000c;
+}
+
+.category {
+  color: #e43e4b;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  margin: 12px 0;
+  font-size: 19px;
+}
+
+.card p {
+  color: #64748b;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+footer {
+  background: #101a2d;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 60px;
+}
+
+footer p {
+  color: #aab6c9;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  .hero h1 { font-size: 25px; }
+  nav { gap: 16px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <div>
+      <div class="logo">NEWS<span>ORA</span></div>
+      <p>L'INFORMATION. EN TEMPS RÉEL.</p>
+    </div>
+    <div>VOTRE MÉDIA D'ACTUALITÉ</div>
+  </div>
+</header>
+
+<nav>
+  <a href="#">Accueil</a>
+  <a href="#monde">Monde</a>
+  <a href="#technologie">Technologie</a>
+  <a href="#economie">Économie</a>
+  <a href="#sport">Sport</a>
+</nav>
+
+<main class="container">
+
+  <section class="hero">
+    <span class="tag">BIENVENUE SUR NEWSORA</span>
+    <h1>L'actualité, autrement.</h1>
+    <p>
+      Retrouvez les informations importantes,
+      des articles détaillés et des analyses
+      dans un seul endroit.
+    </p>
+  </section>
+
+  <h2 class="section-title">Nos rubriques</h2>
+
+  <section class="articles">
+
+    <article class="card" id="monde">
+      <span class="category">Monde</span>
+      <h3>Comprendre l'actualité internationale</h3>
+      <p>Les événements internationaux expliqués
+      simplement et avec leurs sources.</p>
+    </article>
+
+    <article class="card" id="technologie">
+      <span class="category">Technologie</span>
+      <h3>Les innovations qui changent le monde</h3>
+      <p>Intelligence artificielle, numérique
+      et nouvelles technologies.</p>
+    </article>
+
+    <article class="card" id="economie">
+      <span class="category">Économie</span>
+      <h3>Comprendre l'économie</h3>
+      <p>Entreprises, marchés et grandes
+      tendances économiques.</p>
+    </article>
+
+    <article class="card" id="sport">
+      <span class="category">Sport</span>
+      <h3>Le monde du sport</h3>
+      <p>Compétitions, résultats et actualités
+      sportives.</p>
+    </article>
+
+  </section>
+
+  <p style="margin-top:30px;color:#64748b;font-size:12px">
+    Maquette de démonstration : les articles d'actualité
+    seront ajoutés après vérification de leurs sources.
+  </p>
+
+</main>
+
+<footer>
+  <h2>NEWSORA</h2>
+  <p>L'information. En temps réel.</p>
+  <p>© 2026 NEWSORA — Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
