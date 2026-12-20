@@ -3,32 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NEWSORA — L'information en direct</title>
+<title>NEWSORA - Actualités du jour</title>
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
   font-family: Arial, sans-serif;
-  background: #f4f6fa;
+  background: #f3f5f9;
   color: #172033;
 }
 
 header {
   background: #101a2d;
   color: white;
-  padding: 22px 7%;
-}
-
-.top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
+  padding: 25px 7%;
 }
 
 .logo {
-  font-size: 32px;
+  font-size: 34px;
   font-weight: 900;
   letter-spacing: 2px;
 }
@@ -37,15 +29,15 @@ header {
 
 header p {
   color: #cbd5e1;
-  font-size: 13px;
   margin-top: 5px;
+  font-size: 13px;
 }
 
 nav {
   background: #1b2940;
-  padding: 15px 7%;
+  padding: 16px 7%;
   display: flex;
-  gap: 28px;
+  gap: 30px;
   flex-wrap: wrap;
 }
 
@@ -55,17 +47,10 @@ nav a {
   font-size: 14px;
 }
 
-nav a:hover { color: #ff5555; }
-
 .container {
   max-width: 1150px;
   margin: 35px auto;
   padding: 0 20px;
-}
-
-.section-title {
-  font-size: 25px;
-  margin-bottom: 20px;
 }
 
 .hero {
@@ -73,41 +58,46 @@ nav a:hover { color: #ff5555; }
   color: white;
   border-radius: 12px;
   padding: 35px;
-  margin-bottom: 40px;
-}
-
-.tag {
-  display: inline-block;
-  background: #e83c48;
-  color: white;
-  padding: 7px 12px;
-  border-radius: 4px;
-  font-size: 12px;
-  font-weight: bold;
-  margin-bottom: 18px;
+  margin-bottom: 35px;
 }
 
 .hero h1 {
-  font-size: 34px;
-  margin-bottom: 15px;
+  font-size: 32px;
+  margin-bottom: 12px;
 }
 
-.hero p {
-  color: #d3ddeb;
-  line-height: 1.6;
+.hero p { color: #d3ddeb; line-height: 1.6; }
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.section-heading h2 { font-size: 25px; }
+
+#count {
+  color: #64748b;
+  font-size: 13px;
 }
 
 .articles {
   display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
-  gap: 22px;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 20px;
 }
 
 .card {
   background: white;
-  border-radius: 10px;
   padding: 23px;
+  border-radius: 11px;
   box-shadow: 0 3px 14px #0000000c;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
 }
 
 .category {
@@ -118,21 +108,36 @@ nav a:hover { color: #ff5555; }
 }
 
 .card h3 {
-  margin: 12px 0;
   font-size: 19px;
+  line-height: 1.4;
 }
 
-.card p {
+.card .meta {
+  font-size: 12px;
   color: #64748b;
-  line-height: 1.6;
+}
+
+.card a {
+  color: #e43e4b;
+  font-weight: bold;
+  text-decoration: none;
   font-size: 14px;
+  margin-top: auto;
+}
+
+.card a:hover { text-decoration: underline; }
+
+#status {
+  color: #64748b;
+  margin: 20px 0;
+  line-height: 1.6;
 }
 
 footer {
   background: #101a2d;
   color: white;
   text-align: center;
-  padding: 30px;
+  padding: 35px;
   margin-top: 60px;
 }
 
@@ -144,88 +149,155 @@ footer p {
 
 @media(max-width:600px) {
   .hero h1 { font-size: 25px; }
-  nav { gap: 16px; }
 }
 </style>
 </head>
 <body>
 
 <header>
-  <div class="top">
-    <div>
-      <div class="logo">NEWS<span>ORA</span></div>
-      <p>L'INFORMATION. EN TEMPS RÉEL.</p>
-    </div>
-    <div>VOTRE MÉDIA D'ACTUALITÉ</div>
-  </div>
+  <div class="logo">NEWS<span>ORA</span></div>
+  <p>L'INFORMATION. EN TEMPS RÉEL.</p>
 </header>
 
 <nav>
   <a href="#">Accueil</a>
-  <a href="#monde">Monde</a>
-  <a href="#technologie">Technologie</a>
-  <a href="#economie">Économie</a>
-  <a href="#sport">Sport</a>
+  <a href="#actualites">Actualités</a>
+  <a href="#apropos">À propos</a>
 </nav>
 
 <main class="container">
 
   <section class="hero">
-    <span class="tag">BIENVENUE SUR NEWSORA</span>
     <h1>L'actualité, autrement.</h1>
     <p>
-      Retrouvez les informations importantes,
-      des articles détaillés et des analyses
-      dans un seul endroit.
+      Retrouvez les dernières informations
+      et les événements importants du jour.
     </p>
   </section>
 
-  <h2 class="section-title">Nos rubriques</h2>
+  <section id="actualites">
+    <div class="section-heading">
+      <h2>Dernières actualités</h2>
+      <span id="count">Chargement...</span>
+    </div>
 
-  <section class="articles">
-
-    <article class="card" id="monde">
-      <span class="category">Monde</span>
-      <h3>Comprendre l'actualité internationale</h3>
-      <p>Les événements internationaux expliqués
-      simplement et avec leurs sources.</p>
-    </article>
-
-    <article class="card" id="technologie">
-      <span class="category">Technologie</span>
-      <h3>Les innovations qui changent le monde</h3>
-      <p>Intelligence artificielle, numérique
-      et nouvelles technologies.</p>
-    </article>
-
-    <article class="card" id="economie">
-      <span class="category">Économie</span>
-      <h3>Comprendre l'économie</h3>
-      <p>Entreprises, marchés et grandes
-      tendances économiques.</p>
-    </article>
-
-    <article class="card" id="sport">
-      <span class="category">Sport</span>
-      <h3>Le monde du sport</h3>
-      <p>Compétitions, résultats et actualités
-      sportives.</p>
-    </article>
-
+    <p id="status">Récupération des actualités...</p>
+    <div class="articles" id="news-list"></div>
   </section>
 
-  <p style="margin-top:30px;color:#64748b;font-size:12px">
-    Maquette de démonstration : les articles d'actualité
-    seront ajoutés après vérification de leurs sources.
-  </p>
+  <section id="apropos" style="margin-top:50px">
+    <h2>À propos de NEWSORA</h2>
+    <p style="margin-top:12px;color:#64748b;line-height:1.7">
+      NEWSORA rassemble des titres d'actualité provenant
+      de sources d'information identifiées.
+      Chaque lecteur peut consulter l'article original
+      auprès de sa source.
+    </p>
+  </section>
 
 </main>
 
 <footer>
   <h2>NEWSORA</h2>
   <p>L'information. En temps réel.</p>
-  <p>© 2026 NEWSORA — Tous droits réservés.</p>
+  <p>© 2026 NEWSORA</p>
 </footer>
+
+<script>
+async function loadNews() {
+  const list = document.getElementById("news-list");
+  const status = document.getElementById("status");
+  const count = document.getElementById("count");
+
+  try {
+    const response = await fetch("./actualites.json", {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error("Fichier actualites.json introuvable.");
+    }
+
+    const data = await response.json();
+    const articles = data.articles || [];
+
+    list.replaceChildren();
+
+    let displayed = 0;
+
+    articles.forEach(article => {
+      if (!article.title || !article.url) return;
+
+      let url;
+
+      try {
+        url = new URL(article.url);
+      } catch {
+        return;
+      }
+
+      if (url.protocol !== "https:") return;
+
+      const card = document.createElement("article");
+      card.className = "card";
+
+      const category = document.createElement("span");
+      category.className = "category";
+      category.textContent = "Actualité";
+
+      const title = document.createElement("h3");
+      title.textContent = article.title;
+
+      const meta = document.createElement("p");
+      meta.className = "meta";
+
+      let dateText = "Date indisponible";
+
+      if (article.published_at) {
+        const date = new Date(article.published_at);
+
+        if (!Number.isNaN(date.getTime())) {
+          dateText = date.toLocaleString("fr-FR", {
+            dateStyle: "medium",
+            timeStyle: "short"
+          });
+        }
+      }
+
+      meta.textContent =
+        (article.source || "Source inconnue") +
+        " · " + dateText;
+
+      const link = document.createElement("a");
+      link.href = url.href;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "Lire l'article original ↗";
+
+      card.append(category, title, meta, link);
+      list.appendChild(card);
+
+      displayed++;
+    });
+
+    count.textContent = displayed + " articles";
+
+    status.textContent = displayed
+      ? "Actualités récupérées depuis nos sources."
+      : "Aucune actualité disponible pour le moment.";
+
+  } catch (error) {
+    status.textContent =
+      "Impossible de charger les actualités. " +
+      "Notre équipe technique doit vérifier le système.";
+
+    count.textContent = "Indisponible";
+    console.error(error);
+  }
+}
+
+loadNews();
+</script>
 
 </body>
 </html>
