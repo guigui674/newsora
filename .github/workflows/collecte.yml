@@ -1,0 +1,40 @@
+name: Actualisation automatique NEWSORA
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+      timezone: "Europe/Paris"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Recuperer NEWSORA
+        uses: actions/checkout@v7
+
+      - name: Installer Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Recuperer les actualites
+        run: python scripts/collecte.py
+
+      - name: Enregistrer les actualites
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add actualites.json
+
+          if git diff --cached --quiet; then
+            echo "Aucune modification."
+          else
+            git commit -m "Actualisation automatique NEWSORA"
+            git push
+          fi
