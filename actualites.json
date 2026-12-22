@@ -1,23 +1,101 @@
 {
-  "updated_at": "2026-12-22T16:45:44.734782+00:00",
+  "updated_at": "2026-12-22T21:57:29.400654+00:00",
   "articles": [
     {
-      "title": "En Suisse, plus de 70 personnes atteintes de la rougeole placées en quarantaine, des cas contacts en France et en Allemagne",
-      "url": "https://www.franceinfo.fr/sante/plus-de-70-personnes-atteintes-de-la-rougeole-placees-en-quarantaine-en-suisse-des-cas-contacts-en-france-et-allemagne_8340365.html#xtor=RSS-3-[lestitres]",
+      "title": "Hamza \"La Douane\" ne fera pas de stage à l'Elysée car il ne remplit pas \"les conditions d'exemplarité requises\"",
+      "url": "https://www.franceinfo.fr/politique/hamza-la-douane-ne-fera-pas-de-stage-a-l-elysee-car-il-ne-remplit-pas-les-conditions-d-exemplarite-requises_8340710.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
-      "published_at": "2026-12-22T16:29:03+00:00"
+      "published_at": "2026-12-22T21:27:01+00:00"
+    },
+    {
+      "title": "En Ukraine, des frappes russes font six morts et neuf blessés à Zaporijjia",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T21:14:45+00:00"
+    },
+    {
+      "title": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
+      "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T21:00:16+00:00"
+    },
+    {
+      "title": "\"Des salariés pleurent dans les couloirs\" : les personnels de la RTS dénoncent \"une destruction brutale\" du média de service public suisse après l'annonce d'une refonte des programmes de la radio",
+      "url": "https://www.franceinfo.fr/economie/medias/des-salaries-pleurent-dans-les-couloirs-les-personnels-de-la-rts-denoncent-une-destruction-brutale-du-media-de-service-public-suisse-apres-l-annonce-d-une-refonte-des-programmes-de-la-radio_8340539.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T20:43:46+00:00"
+    },
+    {
+      "title": "SpaceX a récupéré le deuxième étage de sa mégafusée Starship, réussissant un doublé historique",
+      "url": "https://www.franceinfo.fr/internet/spacex/spacex-a-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double-historique_8340656.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T20:38:43+00:00"
+    },
+    {
+      "title": "Deux détenus retrouvés pendus chacun dans leur cellule à Villefranche-sur-Saône dans le Rhône",
+      "url": "https://www.franceinfo.fr/societe/prisons/deux-detenus-retrouves-pendus-chacun-dans-leur-cellule-a-villefranche-sur-saone-dans-le-rhone_8340635.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T20:09:42+00:00"
+    },
+    {
+      "title": "Donald Trump annonce qu'un bâtiment hébergeant la Croix-Rouge va être intégré à la Maison Blanche pour en faire son musée",
+      "url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/donald-trump-annonce-qu-un-batiment-hebergeant-la-croix-rouge-va-etre-integre-a-la-maison-blanche-pour-en-faire-son-musee_8340572.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T19:40:12+00:00"
+    },
+    {
+      "title": "Emmanuel Macron au Liban : \"Il ne faut pas abandonner la Finul\", lance le président français avant son départ",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T19:37:33+00:00"
+    },
+    {
+      "title": "Laurent Nuñez demande aux préfets un \"renforcement des mesures de vigilance\" pour les fêtes de fin d'année",
+      "url": "https://www.franceinfo.fr/faits-divers/police/laurent-nunez-demande-aux-prefets-un-renforcement-des-mesures-de-vigilance-pour-les-fetes-de-fin-d-annee_8340596.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T19:11:53+00:00"
+    },
+    {
+      "title": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T18:35:12+00:00"
+    },
+    {
+      "title": "Les Etats-Unis annoncent mener des exercices militaires près de Cuba",
+      "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-annoncent-mener-des-exercices-militaires-pres-de-cuba_8340509.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T18:30:18+00:00"
+    },
+    {
+      "title": "La préfecture de l'Hérault reconduit l'interdiction de la vente des coquillages de l'étang de Thau",
+      "url": "https://www.franceinfo.fr/sante/alimentation/la-prefecture-de-l-herault-prolonge-l-interdiction-de-la-vente-des-coquillages-de-l-etang-de-thau_8340587.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T18:29:09+00:00"
+    },
+    {
+      "title": "A l'approche des fêtes de fin d'année, la journée de mercredi classée rouge dans le sens des départs en Auvergne-Rhône-Alpes et en Île-de-France",
+      "url": "https://www.franceinfo.fr/decouverte/vacances/la-journee-de-mercredi-classee-rouge-dans-le-sens-des-departs-en-auvergne-rhone-alpes-et-en-ile-de-france_8340557.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T18:18:50+00:00"
+    },
+    {
+      "title": "\"Une mesure de bon sens\" : on vous explique pourquoi il est recommandé de garder (un peu) d'argent liquide chez soi, pas seulement face aux cyberattaques",
+      "url": "https://www.franceinfo.fr/economie/votre-argent/une-mesure-de-bon-sens-on-vous-explique-pourquoi-il-est-recommande-de-garder-un-peu-d-argent-liquide-chez-soi-pas-seulement-face-aux-cyberattaques_8340020.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T17:52:28+00:00"
+    },
+    {
+      "title": "Intelligence artificielle, puces électroniques… Comment la guerre entre Washington et Pékin menace les intérêts européens",
+      "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/intelligence-artificielle-puces-electroniques-comment-la-guerre-entre-washington-et-pekin-menace-les-interets-europeens_8340320.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T16:55:57+00:00"
     },
     {
       "title": "La famille de Maël, lycéen éborgné à Tours, dénonce l'attitude \"inhumaine\" des policiers présents lors des faits",
       "url": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/la-famille-de-mael-lyceen-eborgne-a-tours-denonce-l-attitude-inhumaine-des-policiers-presents-lors-des-faits_8340413.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-22T16:27:33+00:00"
-    },
-    {
-      "title": "Les demandes de financement auprès du fonds chaleur reprendront \"d'ici fin janvier 2027\", annonce le gouvernement",
-      "url": "https://www.franceinfo.fr/environnement/energie/les-demandes-de-financement-aupres-du-fonds-chaleur-reprendront-d-ici-fin-janvier-2027-annonce-le-gouvernement_8340416.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T16:25:13+00:00"
     },
     {
       "title": "Un auteur mexicain arrêté pour un crime inspiré de son roman de vampires",
@@ -32,58 +110,22 @@
       "published_at": "2026-12-22T16:14:57+00:00"
     },
     {
-      "title": "Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
-      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T16:14:44+00:00"
-    },
-    {
-      "title": "Volodymyr Zelensky annonce avoir frappé une cible militaire russe à l'aide d'un missile balistique ukrainien",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-avoir-cible-une-base-militaire-russe-a-l-aide-d-un-missile-balistique_8340071.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T16:12:03+00:00"
-    },
-    {
       "title": "Des peines allant de huit à dix ans de prison pour les trois principaux accusés dans le procès de la mort de Diego Maradona",
       "url": "https://www.franceinfo.fr/sports/foot/mort-de-diego-maradona/des-peines-allant-de-huit-a-dix-ans-de-prison-pour-les-trois-principaux-accuses-dans-le-proces-de-la-mort-de-diego-maradona_8340347.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-22T16:05:02+00:00"
     },
     {
-      "title": "La prolongation des soldes d'hivers est-elle vraiment utile ?",
+      "title": "La prolongation des soldes d'hiver est-elle vraiment utile ?",
       "url": "https://www.franceinfo.fr/economie/commerce/la-prolongation-des-soldes-d-hivers-est-elle-vraiment-utile_8340158.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-22T15:57:25+00:00"
-    },
-    {
-      "title": "Deux ressortissants lettons arrêtés en Allemagne pour un projet d'attentat contre un fabricant de drones",
-      "url": "https://www.franceinfo.fr/monde/europe/allemagne/deux-ressortissants-lettons-arretes-en-allemagne-pour-un-projet-d-attentat-contre-un-fabricant-de-drones_8340329.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T15:50:45+00:00"
-    },
-    {
-      "title": "Emmanuel Macron au Liban : \"Il ne faut pas abandonner la Finul\", lance le président français avant son départ",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T15:49:00+00:00"
-    },
-    {
-      "title": "Le bilan de l'explosion meurtrière dans une usine d'armement en Serbie passe à 20 morts",
-      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/le-bilan-de-l-explosion-meurtriere-dans-une-usine-en-serbie-a-20-morts_8340323.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T15:30:49+00:00"
     },
     {
       "title": "Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
       "url": "https://www.franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-22T15:23:07+00:00"
-    },
-    {
-      "title": "Volodymyr Zelensky affirme avoir discuté avec Donald Trump avant les trêves de fin d'année en Ukraine",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-avoir-discute-avec-donald-trump-avant-les-treves-de-fin-d-annee-en-ukraine_8340308.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T15:22:51+00:00"
     },
     {
       "title": "Raymond Mihière, figure historique de la criminalité marseillaise, mis en examen à 75 ans pour \"tentative d'assassinat en bande organisée\"",
@@ -98,64 +140,10 @@
       "published_at": "2026-12-22T14:55:13+00:00"
     },
     {
-      "title": "\"Une mesure de bon sens\" : on vous explique pourquoi il est recommandé de garder (un peu) d'argent liquide chez soi, pas seulement face aux cyberattaques",
-      "url": "https://www.franceinfo.fr/economie/votre-argent/une-mesure-de-bon-sens-on-vous-explique-pourquoi-il-est-recommande-de-garder-un-peu-d-argent-liquide-chez-soi-pas-seulement-face-aux-cyberattaques_8340020.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T14:55:12+00:00"
-    },
-    {
-      "title": "\"Roma Elastica\" : une hallucination filmique autour de Marion Cotillard orchestrée par Bertrand Mandico",
-      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/roma-elastica-une-hallucination-filmique-autour-de-marion-cotillard-orchestree-par-bertrand-mandico_8338700.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T14:31:25+00:00"
-    },
-    {
-      "title": "\"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte",
-      "url": "https://www.franceinfo.fr/environnement/crise-climatique/reportage-le-bulot-c-est-vraiment-une-sentinelle-climat-face-a-la-rarefaction-du-coquillage-les-pecheurs-normands-contraints-de-reduire-leur-flotte_8338940.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T14:16:24+00:00"
-    },
-    {
-      "title": "SpaceX réussira-t-il à créer la première fusée 100% réutilisable ?",
-      "url": "https://www.franceinfo.fr/sciences/espace/spacex-reussira-t-il-a-creer-la-premiere-fusee-100-reutilisable_8340092.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T14:14:38+00:00"
-    },
-    {
-      "title": "L'annulation de la Coupe du monde de fleuret masculin à Paris est \"une déflagration\" pour le président de la Fédération française d'escrime",
-      "url": "https://www.franceinfo.fr/sports/escrime/l-annulation-de-la-coupe-du-monde-de-fleuret-masculin-a-paris-est-une-deflagration-pour-le-president-de-la-federation-francaise-d-escrime_8340113.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T13:50:18+00:00"
-    },
-    {
-      "title": "\"Une aventure de la peinture à travers le voyage\" : à Lille, une exposition consacrée au peintre anglais William Turner et au \"Grand Tour\"",
-      "url": "https://www.franceinfo.fr/culture/arts-expos/peinture/reportage-une-aventure-de-la-peinture-a-travers-le-voyage-a-lille-une-exposition-consacree-au-peintre-anglais-william-turner-et-au-grand-tour_8339993.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T13:46:28+00:00"
-    },
-    {
-      "title": "\"Trois opérations de sauvetage l'une derrière l'autre\" : l'Italie face à un afflux inhabituel de migrants en fin d'année",
-      "url": "https://www.franceinfo.fr/societe/immigration/reportage-trois-operations-de-sauvetage-l-une-derriere-l-autre-l-italie-face-a-un-afflux-inhabituel-de-migrants-en-fin-d-annee_8339828.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T12:49:53+00:00"
-    },
-    {
       "title": "Le Syndicat national des journalistes va saisir la justice après la cyberattaque contre la Commission de la carte de presse",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-syndicat-national-des-journalistes-va-saisir-la-justice-apres-la-cyberattaque-contre-la-commission-de-la-carte-de-presse_8340035.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-22T12:38:34+00:00"
-    },
-    {
-      "title": "Qui est Catherine Pollard, choisie par le Conseil de sécurité de l'ONU comme secrétaire générale par intérim ?",
-      "url": "https://www.franceinfo.fr/monde/onu/qui-est-catherine-pollard-choisie-par-le-conseil-de-securite-de-l-onu-comme-secretaire-generale-par-interim_8339789.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T12:13:01+00:00"
-    },
-    {
-      "title": "Les saisies de cocaïne restent \"à un niveau complètement inédit\" depuis 2025, indique le chef de l'Office antistupéfiants",
-      "url": "https://www.franceinfo.fr/societe/drogue/video-les-saisies-de-cocaine-restent-a-un-niveau-completement-inedit-depuis-2025-indique-le-chef-de-l-office-antistupefiants_8339792.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T10:03:02+00:00"
     },
     {
       "title": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
@@ -164,22 +152,28 @@
       "published_at": "2026-12-22T09:17:24+00:00"
     },
     {
-      "title": "La chasse à la \"perle rare\" pour Noël : entre la sortie de GTA VI et l'IAflation, les consoles de jeux PS5 et Xbox sont en rupture de stock",
-      "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-la-chasse-a-la-perle-rare-pour-noel-entre-la-sortie-de-gta-vi-et-l-iaflation-les-consoles-de-jeux-ps5-et-xbox-sont-en-rupture-de-stock_8314605.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T06:03:43+00:00"
-    },
-    {
       "title": "\"Je mettrai de l'argent sous le matelas\" : avec la multiplication des cyberattaques dans les banques, les usagers réfléchissent à de nouvelles habitudes",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/je-mettrai-de-l-argent-sous-le-matelas-avec-la-multiplication-des-cyberattaques-dans-les-banques-faut-il-stocker-de-l-argent-liquide_8339036.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-22T05:19:42+00:00"
     },
     {
-      "title": "\"Il ne faut pas sous-estimer le risque de vide sécuritaire\" : que va-t-il se passer dans le sud du Liban avec le départ progressif de la Finul ?",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/guerre/il-ne-faut-pas-sous-estimer-le-risque-de-vide-securitaire-que-va-t-il-se-passer-dans-le-sud-du-liban-avec-le-depart-progressif-de-la-finul_8338634.html#xtor=RSS-3-[lestitres]",
+      "title": "\"C'est une vraie opportunité\", se réjouit le Conseil du commerce de France après la prolongation des soldes d'hiver d'une semaine",
+      "url": "https://www.franceinfo.fr/economie/c-est-une-vraie-opportunite-se-rejouit-le-conseil-du-commerce-de-france-apres-la-prolongation-des-soldes-d-hiver-d-une-semaine_8339537.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
-      "published_at": "2026-12-22T04:59:29+00:00"
+      "published_at": "2026-12-22T05:15:34+00:00"
+    },
+    {
+      "title": "Le Congrès américain restreint l'exportation de puces informatiques, l'UE \"regrette\" cette décision et la Chine promet une réponse \"vigoureuse\"",
+      "url": "https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-21T22:25:19+00:00"
+    },
+    {
+      "title": "Les soldes d'hiver seront prolongés d'une semaine pour soutenir les commerçants, annonce le Premier ministre",
+      "url": "https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-21T18:57:21+00:00"
     },
     {
       "title": "La Cnil met en demeure le ministère de l'Action et des Comptes publics pour \"manquements\" après le piratage du fisc cet été",
