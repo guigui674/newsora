@@ -1,17 +1,53 @@
 {
-  "updated_at": "2026-12-22T21:57:29.400654+00:00",
+  "updated_at": "2026-12-23T03:20:11.572214+00:00",
   "articles": [
+    {
+      "title": "Le Conseil d'Etat rejette un recours contre les \"placements en garde à vue massifs\" de lycéens",
+      "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-conseil-d-etat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-de-lyceens_8340746.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T22:49:57+00:00"
+    },
+    {
+      "title": "En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T22:30:43+00:00"
+    },
+    {
+      "title": "Le nouveau Premier ministre israélien Gadi Eisenkot rencontre Donald Trump pour un premier échange",
+      "url": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-rencontre-donald-trump-pour-un-premier-echange_8340749.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T22:20:37+00:00"
+    },
+    {
+      "title": "Des drones tirés sur ordre de Moscou probablement à l'origine de l'explosion dans l'usine d'armement en Serbie, selon le \"New York Times\"",
+      "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/des-drones-tires-sur-ordre-de-moscou-probablement-a-l-origine-de-l-explosion-dans-l-usine-d-armement-en-serbie-selon-le-new-york-times_8340740.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T22:14:15+00:00"
+    },
+    {
+      "title": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
+      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T21:58:57+00:00"
+    },
+    {
+      "title": "Après les incendies en Gironde et dans les Landes, que faire des milliers d'hectares de forêts calcinées ?",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-en-gironde-et-dans-les-landes-que-faire-des-milliers-d-hectares-de-forets-calcinees_8340698.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T21:57:07+00:00"
+    },
+    {
+      "title": "Grand Paris Express : la ligne 18 devrait entrer en service au 1er trimestre 2027",
+      "url": "https://www.franceinfo.fr/economie/transports/grand-paris-express-la-ligne-18-devrait-entrer-en-service-au-1er-trimestre-2027_8340683.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T21:54:26+00:00"
+    },
     {
       "title": "Hamza \"La Douane\" ne fera pas de stage à l'Elysée car il ne remplit pas \"les conditions d'exemplarité requises\"",
       "url": "https://www.franceinfo.fr/politique/hamza-la-douane-ne-fera-pas-de-stage-a-l-elysee-car-il-ne-remplit-pas-les-conditions-d-exemplarite-requises_8340710.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-22T21:27:01+00:00"
-    },
-    {
-      "title": "En Ukraine, des frappes russes font six morts et neuf blessés à Zaporijjia",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T21:14:45+00:00"
     },
     {
       "title": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
@@ -20,16 +56,16 @@
       "published_at": "2026-12-22T21:00:16+00:00"
     },
     {
-      "title": "\"Des salariés pleurent dans les couloirs\" : les personnels de la RTS dénoncent \"une destruction brutale\" du média de service public suisse après l'annonce d'une refonte des programmes de la radio",
-      "url": "https://www.franceinfo.fr/economie/medias/des-salaries-pleurent-dans-les-couloirs-les-personnels-de-la-rts-denoncent-une-destruction-brutale-du-media-de-service-public-suisse-apres-l-annonce-d-une-refonte-des-programmes-de-la-radio_8340539.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T20:43:46+00:00"
-    },
-    {
       "title": "SpaceX a récupéré le deuxième étage de sa mégafusée Starship, réussissant un doublé historique",
       "url": "https://www.franceinfo.fr/internet/spacex/spacex-a-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double-historique_8340656.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-22T20:38:43+00:00"
+    },
+    {
+      "title": "Achat de sèche-cheveux, primes, rémunérations élevées… Près de 600 000 euros d'irrégularités pointées dans le fonctionnement du centre de gestion de la fonction publique territoriale de Corse-du-Sud",
+      "url": "https://www.franceinfo.fr/politique/achat-de-seche-cheveux-primes-remunerations-elevees-pres-de-600-000-euros-d-irregularites-pointees-dans-le-fonctionnement-du-centre-de-gestion-de-la-fonction-publique-territoriale-de-corse-du-sud_8340641.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T20:20:21+00:00"
     },
     {
       "title": "Deux détenus retrouvés pendus chacun dans leur cellule à Villefranche-sur-Saône dans le Rhône",
@@ -56,12 +92,6 @@
       "published_at": "2026-12-22T19:11:53+00:00"
     },
     {
-      "title": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
-      "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T18:35:12+00:00"
-    },
-    {
       "title": "Les Etats-Unis annoncent mener des exercices militaires près de Cuba",
       "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-annoncent-mener-des-exercices-militaires-pres-de-cuba_8340509.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
@@ -86,6 +116,12 @@
       "published_at": "2026-12-22T17:52:28+00:00"
     },
     {
+      "title": "Volodymyr Zelensky affirme avoir discuté avec Donald Trump avant les trêves de fin d'année en Ukraine",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-avoir-discute-avec-donald-trump-avant-les-treves-de-fin-d-annee-en-ukraine_8340308.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-22T17:24:07+00:00"
+    },
+    {
       "title": "Intelligence artificielle, puces électroniques… Comment la guerre entre Washington et Pékin menace les intérêts européens",
       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/intelligence-artificielle-puces-electroniques-comment-la-guerre-entre-washington-et-pekin-menace-les-interets-europeens_8340320.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
@@ -96,12 +132,6 @@
       "url": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/la-famille-de-mael-lyceen-eborgne-a-tours-denonce-l-attitude-inhumaine-des-policiers-presents-lors-des-faits_8340413.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-22T16:27:33+00:00"
-    },
-    {
-      "title": "Un auteur mexicain arrêté pour un crime inspiré de son roman de vampires",
-      "url": "https://www.franceinfo.fr/culture/livres/roman/un-auteur-mexicain-arrete-pour-un-crime-inspire-de-son-roman-de-vampires_8340110.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T16:23:59+00:00"
     },
     {
       "title": "Ce que l'on sait de la plainte pour viol du créateur de contenus Samy Messaoud contre l'animateur Jordan De Luxe",
@@ -128,58 +158,16 @@
       "published_at": "2026-12-22T15:23:07+00:00"
     },
     {
-      "title": "Raymond Mihière, figure historique de la criminalité marseillaise, mis en examen à 75 ans pour \"tentative d'assassinat en bande organisée\"",
-      "url": "https://www.franceinfo.fr/societe/justice/raymond-mihiere-figure-historique-de-la-criminalite-marseillaise-mis-en-examen-a-75-ans-pour-tentative-d-assassinat-en-bande-organisee_8340281.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T15:05:37+00:00"
-    },
-    {
-      "title": "Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T14:55:13+00:00"
-    },
-    {
-      "title": "Le Syndicat national des journalistes va saisir la justice après la cyberattaque contre la Commission de la carte de presse",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-syndicat-national-des-journalistes-va-saisir-la-justice-apres-la-cyberattaque-contre-la-commission-de-la-carte-de-presse_8340035.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T12:38:34+00:00"
-    },
-    {
-      "title": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
-      "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T09:17:24+00:00"
-    },
-    {
-      "title": "\"Je mettrai de l'argent sous le matelas\" : avec la multiplication des cyberattaques dans les banques, les usagers réfléchissent à de nouvelles habitudes",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/je-mettrai-de-l-argent-sous-le-matelas-avec-la-multiplication-des-cyberattaques-dans-les-banques-faut-il-stocker-de-l-argent-liquide_8339036.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-22T05:19:42+00:00"
-    },
-    {
       "title": "\"C'est une vraie opportunité\", se réjouit le Conseil du commerce de France après la prolongation des soldes d'hiver d'une semaine",
       "url": "https://www.franceinfo.fr/economie/c-est-une-vraie-opportunite-se-rejouit-le-conseil-du-commerce-de-france-apres-la-prolongation-des-soldes-d-hiver-d-une-semaine_8339537.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-22T05:15:34+00:00"
     },
     {
-      "title": "Le Congrès américain restreint l'exportation de puces informatiques, l'UE \"regrette\" cette décision et la Chine promet une réponse \"vigoureuse\"",
-      "url": "https://www.franceinfo.fr/monde/usa/le-congres-americain-restreint-l-exportation-de-puces-informatiques-l-ue-regrette-cette-decision-et-la-chine-promet-une-reponse-vigoureuse_8339198.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-21T22:25:19+00:00"
-    },
-    {
       "title": "Les soldes d'hiver seront prolongés d'une semaine pour soutenir les commerçants, annonce le Premier ministre",
       "url": "https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-21T18:57:21+00:00"
-    },
-    {
-      "title": "La Cnil met en demeure le ministère de l'Action et des Comptes publics pour \"manquements\" après le piratage du fisc cet été",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-cnil-met-en-demeure-le-ministere-de-l-action-et-des-comptes-publics-pour-manquements-apres-le-piratage-du-fisc-cet-ete_8323149.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-10T09:23:45+00:00"
     }
   ]
 }
