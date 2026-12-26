@@ -1,11 +1,95 @@
 {
-  "updated_at": "2026-12-26T02:59:53.283415+00:00",
+  "updated_at": "2026-12-26T09:58:02.066607+00:00",
   "articles": [
     {
-      "title": "Guerre en Ukraine : la France est \"déterminée à accroître la pression sur la Russie\" pour \"faire cesser ses actions hostiles\"",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-[lestitres]",
+      "title": "Pneus neige : pour la première fois, des automobilistes mal équipés peuvent être verbalisés dans deux départements des Alpes",
+      "url": "https://www.franceinfo.fr/environnement/meteo/neige/pneus-neige-pour-la-premiere-fois-des-automobilistes-mal-equipes-peuvent-etre-verbalises-dans-deux-departements-des-alpes_8344976.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
-      "published_at": "2026-12-25T21:52:01+00:00"
+      "published_at": "2026-12-26T09:46:17+00:00"
+    },
+    {
+      "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée avec l'aide de centaines de bénévoles",
+      "url": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T09:41:42+00:00"
+    },
+    {
+      "title": "LeBron James devient le premier père à jouer contre son fils en NBA lors de la victoire des Sixers contre les Lakers",
+      "url": "https://www.franceinfo.fr/sports/basket/nba/lebron-james-devient-le-premier-pere-a-jouer-contre-son-fils-en-nba-lors-de-la-victoire-des-sixers-contre-les-lakers_8345048.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T09:41:07+00:00"
+    },
+    {
+      "title": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
+      "url": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T09:36:09+00:00"
+    },
+    {
+      "title": "Cela fait \"60 ans qu’il n'avait pas fait aussi chaud le jour de Noël\", note le météorologue Patrick Marlière",
+      "url": "https://www.franceinfo.fr/environnement/meteo/cela-fait-60-ans-qu-il-n-avait-pas-fait-aussi-chaud-le-jour-de-noel-note-le-meteorologue-patrick-marliere_8345018.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T08:13:56+00:00"
+    },
+    {
+      "title": "Une carte détaillée et inédite de l'état de nos forêts anciennes produite par l'Inrae pour mieux appréhender les zones à protéger",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/forets/une-carte-detaillee-et-inedite-de-l-etat-de-nos-forets-anciennes-produite-par-l-inrae-pour-mieux-apprehender-les-zones-a-proteger_8345006.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T07:54:02+00:00"
+    },
+    {
+      "title": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
+      "url": "https://www.franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T07:37:21+00:00"
+    },
+    {
+      "title": "\"Je ne consomme pas du tout dans ce magasin\" : le boom des plateformes de revente de cartes-cadeaux après Noël",
+      "url": "https://www.franceinfo.fr/decouverte/noel/je-ne-consomme-pas-du-tout-dans-ce-magasin-le-boom-des-plateformes-de-revente-de-cartes-cadeaux-apres-noel_8344520.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T07:19:20+00:00"
+    },
+    {
+      "title": "Au moins 17 morts en Equateur dans des glissements de terrain liés au phénomène El Niño",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-17-morts-en-equateur-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_8344994.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T06:56:42+00:00"
+    },
+    {
+      "title": "Alpine lance un rappel des modèles A390 à cause d'un risque incendie",
+      "url": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T06:52:51+00:00"
+    },
+    {
+      "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+      "url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T06:41:17+00:00"
+    },
+    {
+      "title": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T06:16:54+00:00"
+    },
+    {
+      "title": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T06:01:23+00:00"
+    },
+    {
+      "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+      "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T06:00:36+00:00"
+    },
+    {
+      "title": "Chanson française : six jeunes talents à suivre ou à découvrir en 2027",
+      "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/chanson-francaise-six-jeunes-talents-a-suivre-ou-a-decouvrir-en-2027_8319783.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-26T05:05:02+00:00"
     },
     {
       "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
@@ -20,22 +104,16 @@
       "published_at": "2026-12-25T21:06:07+00:00"
     },
     {
+      "title": "\"On sait qu'il attend quelque part, et on sera là pour aller le trouver\" : de nouvelles recherches pour retrouver Luka Gaugein",
+      "url": "https://www.franceinfo.fr/faits-divers/on-sait-qu-il-attend-quelque-part-et-on-sera-la-pour-aller-le-trouver-de-nouvelles-recherches-pour-retrouver-luka-gaugein_8344655.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-25T21:05:12+00:00"
+    },
+    {
       "title": "Les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans le remake des finales NBA",
       "url": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-de-victor-wembanyama-s-imposent-face-aux-new-york-knicks-dans-le-remake-des-finales-nba_8344646.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-25T20:29:55+00:00"
-    },
-    {
-      "title": "En Israël, Gadi Eisenkot veut rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou",
-      "url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T19:09:32+00:00"
-    },
-    {
-      "title": "Un homme d'une soixantaine d'années meurt après une avalanche alors qu'il pratiquait le ski de randonnée, seul, dans le massif de Belledonne",
-      "url": "https://www.franceinfo.fr/faits-divers/un-homme-d-une-soixantaine-d-annees-meurt-apres-une-avalanche-alors-qu-il-pratiquait-le-ski-de-randonnee-seul-dans-le-massif-de-belledonne_8344580.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T18:06:03+00:00"
     },
     {
       "title": "Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"son feu vert\", explique la ministre de la Santé",
@@ -50,42 +128,6 @@
       "published_at": "2026-12-25T17:27:13+00:00"
     },
     {
-      "title": "Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño",
-      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T17:23:47+00:00"
-    },
-    {
-      "title": "\"Nous sommes dans un pays où l'on finit par légitimer les discours racistes\", regrette Lilian Thuram, présent à la \"Marche pour le vivre ensemble\"",
-      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/nous-sommes-dans-un-pays-ou-l-on-finit-par-legitimer-les-discours-racistes-regrette-lilian-thuram-present-a-la-marche-pour-le-vivre-ensemble_8344535.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T17:02:51+00:00"
-    },
-    {
-      "title": "\"On a pu dégager les voies respiratoires\", le judoka français Dayyan Boulemtafes et son frère sauvent deux skieurs emportés par une avalanche",
-      "url": "https://www.franceinfo.fr/sports/judo/on-a-pu-degager-les-voies-respiratoires-le-judoka-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs-emportes-par-une-avalanche_8344436.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T16:21:28+00:00"
-    },
-    {
-      "title": "Les lunettes connectées Meta dans le viseur des justices européennes",
-      "url": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T15:52:20+00:00"
-    },
-    {
-      "title": "La Chine appelle les Etats-Unis à \"cesser leurs menaces de recours à la force\" contre Cuba",
-      "url": "https://www.franceinfo.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_8344355.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T15:47:33+00:00"
-    },
-    {
-      "title": "L'Iran affirme avoir autorisé le passage de navires chinois par le détroit d'Ormuz, malgré le blocus américain",
-      "url": "https://www.franceinfo.fr/monde/iran/crise-dans-le-detroit-d-ormuz/l-iran-affirme-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_8344418.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T15:25:02+00:00"
-    },
-    {
       "title": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
       "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
@@ -98,34 +140,10 @@
       "published_at": "2026-12-25T15:03:04+00:00"
     },
     {
-      "title": "L'accès accéléré au nouveau traitement contre le cancer du pancréas est une \"avancée majeure\", souligne une oncologue",
-      "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-une-avancee-majeure-souligne-une-oncologue_8344424.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T14:47:58+00:00"
-    },
-    {
       "title": "Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
       "url": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-25T14:37:43+00:00"
-    },
-    {
-      "title": "Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ?",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T14:23:16+00:00"
-    },
-    {
-      "title": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
-      "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T14:15:38+00:00"
-    },
-    {
-      "title": "\"Harry Potter\" : un retour à l'école des sorciers qui tient toutes ses promesses",
-      "url": "https://www.franceinfo.fr/culture/series/harry-potter-un-retour-a-l-ecole-des-sorciers-qui-tient-toutes-ses-promesses_8344229.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T13:54:19+00:00"
     },
     {
       "title": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
@@ -138,36 +156,6 @@
       "url": "https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-25T11:03:19+00:00"
-    },
-    {
-      "title": "\"Il n'y a pas de repos pour un soldat\" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T10:29:43+00:00"
-    },
-    {
-      "title": "Fermeture définitive et plus rapide que prévue des BHV à Paris et des Yvelines, on vous explique pourquoi",
-      "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/fermeture-definitive-et-plus-rapide-que-prevue-des-bhv-a-paris-et-des-yvelines-on-vous-explique-pourquoi-3471500.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T10:15:39+00:00"
-    },
-    {
-      "title": "\"Le plus beau cadeau de Noël que j'aie pu recevoir\", réagit Valérie Paecht, atteinte d'un cancer du pancréas, après l'annonce de l'accès accéléré au Rasonque",
-      "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T09:26:16+00:00"
-    },
-    {
-      "title": "\"Quelque chose de spectaculaire et positif va se produire\" : comment l'éventualité d'une intervention des Etats-Unis à Cuba a pris de l'épaisseur",
-      "url": "https://www.franceinfo.fr/monde/cuba/quelque-chose-de-spectaculaire-et-positif-va-se-produire-comment-l-eventualite-d-une-intervention-des-etats-unis-a-cuba-a-pris-de-l-epaisseur_8343071.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T05:57:40+00:00"
-    },
-    {
-      "title": "Achat en ligne ou en magasin, produits spécifiques… Pouvez-vous toujours faire rembourser un cadeau ?",
-      "url": "https://www.franceinfo.fr/decouverte/noel/achat-en-ligne-ou-en-magasin-produits-specifiques-pouvez-vous-toujours-faire-rembourser-un-cadeau_8343395.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-25T05:25:06+00:00"
     }
   ]
 }
