@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-29T21:50:04.908671+00:00",
+  "updated_at": "2026-12-30T03:31:22.302930+00:00",
   "articles": [
+    {
+      "title": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
+      "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-29T22:55:45+00:00"
+    },
+    {
+      "title": "L'économiste Paul Jorion, qui avait anticipé la crise de 2008, est mort",
+      "url": "https://www.franceinfo.fr/economie/l-economiste-paul-jorion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-29T22:41:07+00:00"
+    },
+    {
+      "title": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-29T22:19:04+00:00"
+    },
+    {
+      "title": "Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion",
+      "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/geckos-perroquets-felins-le-trafic-d-especes-sauvage-est-en-pleine-expansion_8348993.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-29T22:18:01+00:00"
+    },
+    {
+      "title": "Après les frappes américaines, Cuba tourne au ralenti",
+      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-cuba-tourne-au-ralenti_8349014.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-29T22:12:42+00:00"
+    },
+    {
+      "title": "Violences conjugales : au Royaume-Uni, un homme condamné à 11 ans de prison grâce à un geste discret d'appel à l'aide",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/violences-conjugales-au-royaume-uni-un-homme-condamne-a-11-ans-grace-a-un-geste-discret-d-appel-a-l-aide_8349023.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-29T22:08:35+00:00"
+    },
+    {
+      "title": "\"On commençait à avoir très chaud\" : le témoignage des passagers du TGV Paris-Toulon retardé de 8 heures",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-commencait-a-avoir-tres-chaud-le-temoignage-des-passagers-du-tgv-paris-toulon-retarde-de-heures_8348984.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-29T22:07:11+00:00"
+    },
+    {
+      "title": "Les images spectaculaires de la dernière éruption du volcan Kilauea à Hawaï",
+      "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/eruptions-volcaniques/les-images-spectaculaires-de-la-derniere-eruption-du-volcan-kilauea-a-hawai_8349110.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-29T21:59:44+00:00"
+    },
+    {
+      "title": "Les résolutions du Nouvel An marchent plus souvent qu'on ne le croit, selon une étude",
+      "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/les-resolutions-du-nouvel-an-marchent-plus-souvent-qu-on-ne-le-croit-selon-une-etude_8348936.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-29T21:57:07+00:00"
+    },
+    {
+      "title": "Guerre en Ukraine : le Philharmonique de Vienne défend le choix controversé d'un chef d'orchestre russe pour son concert du Nouvel An",
+      "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/guerre-en-ukraine-le-philharmonique-de-vienne-defend-le-choix-controverse-d-un-chef-d-orchestre-russe-pour-son-concert-du-nouvel-an_8348933.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-29T21:39:08+00:00"
+    },
+    {
+      "title": "Deauville vote en faveur d'une taxe sur les résidences secondaires vides",
+      "url": "https://www.franceinfo.fr/economie/immobilier/deauville-vote-en-faveur-d-une-taxe-sur-les-residences-secondaires-vides_8349098.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2026-12-29T21:31:11+00:00"
+    },
     {
       "title": "Après la cyberattaque du cadastre, 35 millions de propriétaires potentiellement piratés, selon un site spécialisé",
       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/apres-la-cyberattaque-du-cadastre-35-millions-de-proprietaires-potentiellement-pirates-selon-un-site-specialise_8349053.html#xtor=RSS-3-[lestitres]",
@@ -8,28 +74,10 @@
       "published_at": "2026-12-29T21:13:55+00:00"
     },
     {
-      "title": "Après les frappes américaines, Cuba tourne au ralenti",
-      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-cuba-tourne-au-ralenti_8349014.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-29T21:09:34+00:00"
-    },
-    {
-      "title": "Après les frappes américaines sur La Havane, Cuba appelle l'ONU à \"empêcher toute nouvelle agression\" des Etats-Unis",
-      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-le-conseil-de-securite-de-l-onu-se-reunit-mardi-apres-midi_8348150.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-29T21:07:44+00:00"
-    },
-    {
       "title": "Le navigateur Kevin Escoffier, condamné pour agressions sexuelles, renonce à faire appel",
       "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/le-navigateur-kevin-escoffier-condamne-pour-agressions-sexuelles-renonce-a-faire-appel_8349056.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-29T20:46:43+00:00"
-    },
-    {
-      "title": "Violences conjugales : au Royaume-Uni, un homme condamné à 11 ans grâce à un geste discret d'appel à l'aide",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/violences-conjugales-au-royaume-uni-un-homme-condamne-a-11-ans-grace-a-un-geste-discret-d-appel-a-l-aide_8349023.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-29T20:33:44+00:00"
     },
     {
       "title": "Le jeu vidéo de navigation Virtual Regatta victime d'une cyberattaque, des données personnelles des joueurs dérobées",
@@ -42,18 +90,6 @@
       "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-29T20:23:30+00:00"
-    },
-    {
-      "title": "Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion",
-      "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/geckos-perroquets-felins-le-trafic-d-especes-sauvage-est-en-pleine-expansion_8348993.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-29T19:58:07+00:00"
-    },
-    {
-      "title": "\"On commençait à avoir très chaud\" : le témoignage des passagers du TGV Paris-Toulon retardé de ! heures",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-commencait-a-avoir-tres-chaud-le-temoignage-des-passagers-du-tgv-paris-toulon-retarde-de-heures_8348984.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-29T19:57:18+00:00"
     },
     {
       "title": "Frappes américaines sur Cuba : à l'ONU, les Etats-Unis exhortés à s'abstenir de toute nouvelle attaque",
@@ -72,12 +108,6 @@
       "url": "https://www.franceinfo.fr/sciences/espace/deux-astronautes-ont-reussi-une-reparation-a-l-exterieur-de-l-iss-apres-cinq-heures-d-intervention_8348963.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-29T19:25:00+00:00"
-    },
-    {
-      "title": "Les pertes liées à la grève à l'Opéra de Paris s'élèvent désormais à 6,2 millions d'euros",
-      "url": "https://www.franceinfo.fr/culture/les-pertes-liees-a-la-greve-a-l-opera-de-paris-s-elevent-desormais-a-6-2-millions-d-euros_8348978.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-29T19:14:29+00:00"
     },
     {
       "title": "Joseph Menconi, figure du grand banditisme corse, a été abattu en pleine rue à Cannes",
@@ -104,34 +134,10 @@
       "published_at": "2026-12-29T17:29:47+00:00"
     },
     {
-      "title": "Plus de 5 700 exilés sont morts en 2026 en tentant de rejoindre l'Espagne",
-      "url": "https://www.franceinfo.fr/monde/europe/migrants/plus-de-5-700-migrants-sont-morts-en-2026-en-tentant-de-rejoindre-l-espagne_8348633.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-29T17:18:27+00:00"
-    },
-    {
-      "title": "\"Avis de tempête\" : Christian Clavier fait le pari de faire rire avec \"La Joconde\" et une crise diplomatique",
-      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/avis-de-tempete-christian-clavier-fait-le-pari-de-faire-rire-avec-la-joconde-et-une-crise-diplomatique_8348519.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-29T17:14:10+00:00"
-    },
-    {
       "title": "Mark Zuckerberg, Sam Altman, Elon Musk… Les grands patrons de l'IA auditionnés par le Congrès américain le 9 février",
       "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/mark-zuckerberg-sam-altman-elon-musk-les-grands-patrons-de-l-ia-auditionnes-par-le-congres-americain-le-9-fevrier_8348843.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2026-12-29T17:12:46+00:00"
-    },
-    {
-      "title": "Un réseau de prostitution démantelé entre la France, l'Espagne et la Colombie, 14 personnes interpellées",
-      "url": "https://www.franceinfo.fr/societe/prostitution/un-reseau-de-prostitution-demantele-entre-la-france-l-espagne-et-la-colombie-14-personnes-interpellees_8348849.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-29T17:11:37+00:00"
-    },
-    {
-      "title": "Max, le chiot de 6 mois offert au pape Léon XIV",
-      "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/max-le-chiot-de-6-mois-offert-au-pape-leon-xiv_8348750.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-29T17:00:01+00:00"
     },
     {
       "title": "Bunker, réservoirs d'eau, groupes électrogènes... Les travaux dans la villa de Sam Altman alimentent les fantasmes sur une apocalypse liée à l'IA",
@@ -164,10 +170,10 @@
       "published_at": "2026-12-29T14:28:54+00:00"
     },
     {
-      "title": "Figure importante du narcotrafic, détenu dans un quartier de haute sécurité… Qui est Mouez Kattoursi, qui s'est volatilisé après avoir été remis en liberté surveillée ?",
-      "url": "https://www.franceinfo.fr/faits-divers/figure-importante-du-narcotrafic-detenu-dans-un-quartier-de-haute-securite-qui-est-mouez-kattoursi-qui-s-est-volatilise-apres-avoir-ete-remis-en-liberte-surveillee_8348540.html#xtor=RSS-3-[lestitres]",
+      "title": "\"Aucune guerre n'a libéré un pays et sa population\" : à New York, ces Américains désapprouvent les frappes à Cuba",
+      "url": "https://www.franceinfo.fr/monde/cuba/reportage-aucune-guerre-n-a-libere-un-pays-et-sa-population-a-new-york-ces-americains-desapprouvent-les-frappes-a-cuba_8348222.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
-      "published_at": "2026-12-29T14:11:11+00:00"
+      "published_at": "2026-12-29T14:04:35+00:00"
     },
     {
       "title": "Ce qu'il faut savoir de la \"doctrine Monroe\", un texte vieux de deux siècles exhumé par Donald Trump pour justifier sa politique étrangère",
@@ -176,16 +182,10 @@
       "published_at": "2026-12-29T13:38:13+00:00"
     },
     {
-      "title": "Un accident de manège meurtrier à La Grande-Motte, les habitants sous le choc",
-      "url": "https://www.franceinfo.fr/faits-divers/accident/un-accident-de-manege-meurtrier-a-la-grande-motte-les-habitants-sous-le-choc_8347190.html#xtor=RSS-3-[lestitres]",
+      "title": "Une nouvelle attaque russe fait trois morts à Zaporijjia, dans le sud de l'Ukraine",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-nouvelle-attaque-russe-fait-trois-morts-a-zaporijjia-dans-le-sud-de-l-ukraine_8348477.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
-      "published_at": "2026-12-28T16:25:14+00:00"
-    },
-    {
-      "title": "Chute d'une nacelle, enquête ouverte pour homicide involontaire… Ce que l'on sait de la mort d'une fillette dans un accident de manège à La Grande-Motte",
-      "url": "https://www.franceinfo.fr/faits-divers/chute-d-une-nacelle-enquete-ouverte-pour-homicide-involontaire-ce-que-l-on-sait-de-la-mort-d-une-fillette-dans-un-accident-de-manege-a-la-grande-motte_8346866.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2026-12-28T12:49:48+00:00"
+      "published_at": "2026-12-29T10:57:45+00:00"
     }
   ]
 }
