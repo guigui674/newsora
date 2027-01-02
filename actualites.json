@@ -1,11 +1,53 @@
 {
-  "updated_at": "2027-01-02T00:43:43.509305+00:00",
+  "updated_at": "2027-01-02T07:44:42.443775+00:00",
   "articles": [
     {
-      "title": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter",
-      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/on-a-rehausse-tout-ce-qu-on-a-pu-d-importantes-inondations-dans-le-sud-ouest-l-eau-continue-de-monter_8352839.html#xtor=RSS-3-[lestitres]",
+      "title": "Tempête Eric : la Corse passe en vigilance orange “pluie-inondation”, comme la Gironde et les Landes, dont l’alerte rouge a été levée",
+      "url": "https://www.franceinfo.fr/environnement/meteo/tempete-eric-la-corse-passe-en-vigilance-orange-pluie-inondation-comme-la-gironde-et-les-landes-dont-l-alerte-rouge-a-ete-levee_8353304.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
-      "published_at": "2027-01-01T21:05:46+00:00"
+      "published_at": "2027-01-02T07:11:15+00:00"
+    },
+    {
+      "title": "\"C'est de pire en pire\" : après de nouvelles frappes américaines et israéliennes en Iran, les villes d'Israël sous la menace des missiles iraniens",
+      "url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/c-est-de-pire-en-pire-apres-de-nouvelles-frappes-americaines-et-israeliennes-en-iran-les-villes-d-israel-sous-la-menace-des-missiles-iraniens_7999868.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2027-01-02T07:03:33+00:00"
+    },
+    {
+      "title": "Les Etats-Unis et Israël ont lancé des bombardements massifs contre l'Iran dans la nuit, Téhéran riposte contre plusieurs pays du Golfe",
+      "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-etats-unis-et-israel-ont-lance-des-bombardements-massifs-contre-l-iran-dans-la-nuit-teheran-riposte-contre-plusieurs-pays-du-golfe_8353241.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2027-01-02T06:26:02+00:00"
+    },
+    {
+      "title": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
+      "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2027-01-02T05:52:24+00:00"
+    },
+    {
+      "title": "Tchernobyl, Léon Marchand, Céline Dion… Cinq documentaires marquants de 2026 à voir ou à revoir sur france.tv",
+      "url": "https://www.franceinfo.fr/culture/cinema/documentaires/videos-tchernobyl-leon-marchand-celine-dion-cinq-documentaires-marquants-de-2026-a-voir-ou-a-revoir-sur-france-tv_8321481.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2027-01-02T05:50:36+00:00"
+    },
+    {
+      "title": "Visualisez les nouveaux tarifs des TGV qui entrent en vigueur en 2027",
+      "url": "https://www.franceinfo.fr/economie/transports/sncf/visualisez-les-nouveaux-tarifs-des-tgv-qui-entrent-en-vigueur-en-2027_8349848.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2027-01-02T05:49:51+00:00"
+    },
+    {
+      "title": "\"You Can See Everything\", \"The Last Pickpocket in New York\", \"Les Cœurs affamés\"... Quels sont les films à voir (ou pas) cette semaine au cinéma ?",
+      "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/you-can-see-everything-the-last-pickpocket-in-new-york-les-c-urs-affames-quels-sont-les-films-a-voir-ou-pas-cette-semaine-au-cinema_8350331.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2027-01-02T05:00:03+00:00"
+    },
+    {
+      "title": "Une femme tuée à l'arme blanche chez elle en Haute-Savoie la nuit du Nouvel An, son conjoint placé en garde à vue",
+      "url": "https://www.franceinfo.fr/faits-divers/une-femme-tuee-a-l-arme-blanche-chez-elle-en-haute-savoie-la-nuit-du-nouvel-an-son-conjoint-place-en-garde-a-vue_8352950.html#xtor=RSS-3-[lestitres]",
+      "source": "Franceinfo",
+      "published_at": "2027-01-01T21:45:04+00:00"
     },
     {
       "title": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
@@ -74,12 +116,6 @@
       "published_at": "2027-01-01T16:31:35+00:00"
     },
     {
-      "title": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
-      "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2027-01-01T16:27:30+00:00"
-    },
-    {
       "title": "Le marché automobile français a rebondi en 2026, porté par l'envolée des ventes de voitures électrique",
       "url": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
@@ -90,18 +126,6 @@
       "url": "https://www.franceinfo.fr/culture/musique/louie-perez-cofondateur-du-groupe-los-lobos-et-artisan-du-succes-de-la-bamba-est-mort-a-73-ans_8352629.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2027-01-01T16:10:52+00:00"
-    },
-    {
-      "title": "\"C'est magique !\" : le nouvel An sur les Champs-Élysées, étape obligée pour de nombreux touristes et Parisiens",
-      "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/reportage-c-est-magique-le-nouvel-an-sur-les-champs-elysees-etape-obligee-pour-de-nombreux-touristes-et-parisiens_8352134.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2027-01-01T15:30:37+00:00"
-    },
-    {
-      "title": "Rock français : cinq groupes prometteurs à écouter ou à voir en concert en 2027",
-      "url": "https://www.franceinfo.fr/culture/musique/rock-francais-cinq-groupes-prometteurs-a-ecouter-ou-a-voir-en-concert-en-2027_8339717.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2027-01-01T15:29:05+00:00"
     },
     {
       "title": "Un chef russe, un ballet dans l'Académie des sciences, les Petites Chanteuses de Vienne… Voici dix instantanés marquants du prestigieux concert du Nouvel An 2027 à Vienne",
@@ -122,58 +146,10 @@
       "published_at": "2027-01-01T14:56:30+00:00"
     },
     {
-      "title": "À Marseille, le corps calciné découvert mercredi est celui d'un adolescent de 15 ans qui a reçu quatre coups de couteau",
-      "url": "https://www.franceinfo.fr/faits-divers/a-marseille-le-corps-calcine-decouvert-mercredi-est-celui-d-un-adolescent-de-15-ans-qui-a-recu-quatre-coups-de-couteau_8352551.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2027-01-01T14:44:34+00:00"
-    },
-    {
-      "title": "Frappes américaines à Cuba : quelle est cette loi anticommuniste datant de la guerre froide et ressuscitée par Donald Trump ?",
-      "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/frappes-americaines-a-cuba-quelle-est-cette-loi-anticommuniste-datant-de-la-guerre-froide-et-ressuscitee-par-donald-trump_8352383.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2027-01-01T14:33:53+00:00"
-    },
-    {
-      "title": "A Gaza, des frappes israéliennes font au moins 15 morts, dont deux enfants",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2027-01-01T14:01:17+00:00"
-    },
-    {
       "title": "Entre critiques d'Emmanuel Macron, ambitions et promesses de renouveau, les candidats à l'élection présidentielle adressent leurs vœux pour 2027",
       "url": "https://www.franceinfo.fr/elections/entre-critiques-d-emmanuel-macron-ambitions-et-promesses-de-renouveau-les-candidats-a-l-election-presidentielle-adressent-leurs-v-ux-pour-2027_8352263.html#xtor=RSS-3-[lestitres]",
       "source": "Franceinfo",
       "published_at": "2027-01-01T13:56:47+00:00"
-    },
-    {
-      "title": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret",
-      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/avec-la-tempete-eric-les-risques-d-inondation-sont-d-autant-plus-importants-que-notre-foret-a-brule-souligne-le-maire-de-lege-cap-ferret_8352494.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2027-01-01T13:35:48+00:00"
-    },
-    {
-      "title": "\"Aujourd'hui, j'ai peur du noir, d'une foule, d'une simple bougie\", témoigne Charlotte, rescapée de l'incendie de Crans-Montana, lors d'une cérémonie de commémoration en Suisse",
-      "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/video-aujourd-hui-j-ai-peur-du-noir-d-une-foule-d-une-simple-bougie-temoigne-charlotte-rescapee-de-l-incendie-de-crans-montana-lors-d-une-ceremonie-de-commemoration-en-suisse_8352335.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2027-01-01T12:40:06+00:00"
-    },
-    {
-      "title": "Wemby bat un nouveau record en NBA et fait briller les Spurs face aux Hornets pour le Nouvel An",
-      "url": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/wemby-bat-un-nouveau-record-en-nba-et-fait-briller-les-spurs-face-aux-hornets-pour-le-nouvel-an_8352296.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2027-01-01T10:03:25+00:00"
-    },
-    {
-      "title": "Visionnez le traditionnel feu d'artifice du Nouvel An sur les Champs-Elysées, à Paris",
-      "url": "https://www.franceinfo.fr/culture/video-visionnez-le-traditionnel-feu-d-artifice-du-nouvel-an-sur-les-champs-elysees-a-paris_8352233.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2027-01-01T09:57:11+00:00"
-    },
-    {
-      "title": "\"Ça nous paraîtrait étrange d'aller en boîte de nuit\" : à Crans-Montana, un réveillon entre festivités et recueillement, un an après l'incendie meurtrier",
-      "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-ca-nous-paraitrait-etrange-d-aller-en-boite-de-nuit-a-crans-montana-un-reveillon-entre-festivites-et-recueillement-un-an-apres-l-incendie-meurtrier_8351915.html#xtor=RSS-3-[lestitres]",
-      "source": "Franceinfo",
-      "published_at": "2027-01-01T09:22:23+00:00"
     },
     {
       "title": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
